@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+        //lkpd 6 no 1/
+        let total;
+        let hadir;
+        let nama;
+        let nilaiMtk;
+        let nilaiIndo;
+        let nilaiIngg;
+        let nilaiDPK;
+        let nilaiAgama;
+        
+        for(let i = 1; i <= 5; i++){
+        nama = prompt("Masukan nama peserta ke-" + i);
+        nilaiMtk = Number(prompt("Masukkan nilai mtk siswa ke-" + i));
+        nilaiIndo = Number(prompt("Masukkan nilai indo siswa ke-" + i));
+        nilaiIngg = Number(prompt("Masukkan nilai ingg siswa ke-" + i));
+        nilaiDPK = Number(prompt("Masukkan nilai DPK siswa ke-" + i));
+        nilaiAgama = Number(prompt("Masukkan nilai agama siswa ke-" + i));
+        hadir = prompt("Masukkan persentase kehadiran siswa ke-");
+        total = 0;
+        total = total + (nilaiMtk + nilaiIndo + nilaiIngg + nilaiDPK + nilaiAgama);
+
+        if (total >= 475 && hadir == 100){
+            alert(`Selamat ${nama}, total nilaimu ${total}, kamu memenuhi kriteria!. kamu mendapatkan juara!`);
+        } else {
+            alert(`Mohon maaf ${nama}, kamu belum memenuhi kriteria`)
+        }
+    }
+
+
+    latihan
+
+</script>
+</body>
+</html>

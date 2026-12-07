@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //try catch menentukan nilai terbesar//
+        // let nilai1 = prompt("masukan nilai pertama")
+        // let nilai2 = prompt("masukan nilai kedua")
+        // let nilai3 = prompt("masukan nilai ketiga")
+
+        // try {
+        //     if (parseInt(nilai1) < 0 || parseInt(nilai1) > 100) {
+        //         throw "Error1";
+        //     }
+        //     if (parseInt(nilai2) < 0 || parseInt(nilai2) > 100) {
+        //         throw "Error1";
+        //     }
+        //     if (parseInt(nilai3) < 0 || parseInt(nilai3) > 100) {
+        //         throw "Error1";
+        //     }
+        // } catch (err) {
+        //     if (err == "Error1") {
+        //         alert("Nilai harus antara 0 dan 100");
+        //     }
+        // }
+
+        //soal no 3 mwnwntukan kondisi saklar//
+        // let kondisi = prompt("masukan kondisi")
+        // try {
+        //     if (kondisi == "1") {
+        //         alert("lampu menyala")
+        //     } else if (kondisi == "0") {
+        //         alert("lampu mati")
+        //     } else {
+        //         throw "Error1";
+        //     }
+        // } catch (err) {
+        //     if (err == "Error1") {
+        //         alert("Kondisi tidak valid. Harap masukkan 'on' atau 'off'.");
+        //     }
+        // }
+
+
+     //soal 4 menginput tiga barang menggunakan looping dan try catch mnejumlahkan harga dan menjumlhkan potongan//
+     
+        // let barang = [];
+        // let totalharga = 0;
+        // for (let i = 0; i < 3; i++) {
+        //     let barang = prompt(`Masukkan nama barang ke-${i + 1}:`);
+        //     let hargakeseluruhan = prompt(`Masukkan harga barang ke-${i + 1}:`);
+        //     totalharga += parseInt(hargakeseluruhan);
+        // }
+        // try {
+        //     if (totalharga > 100000) {
+        //         alert("dapat diberikan potongan harga 10%")
+        //             alert(totalharga * 10 / 100);
+        //             alert("total harga setelah potongan " + (totalharga - (totalharga * 10 / 100)));
+        //                 }else if (totalharga < 100000) {
+        //                              alert("tidak dapat diberikan potongan harga")
+        //         } else {
+        //             throw "Error1";
+        //         }
+        //    }catch (err) {
+        //             if (err == "Error1") {
+        //                 alert("Terjadi kesalahan dalam perhitungan total harga.");
+        //             }
+        // }
+    
+      
+    //no 5//
+    //     let jamkerja = prompt("masukan jam kerja")
+    // try {
+    //     if (jamkerja <6){
+    //         alert("uang lembur Rp.100000");
+    //     }else if (jamkerja ==6) {
+    //         alert("uang lembur Rp.200000");
+    //     } else if (jamkerja > 6) {
+    //         alert("uang lembur Rp.300000");
+
+    //     } else {
+    //         throw "Error1";
+    //     }
+    // } catch (error1) {
+    //     if (error1 == "Error1"){
+    //         alert("anda tidak lembur")
+    //     }
+    // }
+
+
+//soal 6//
+let tinggiair = prompt("masukan tinggi air")
+try {
+    if (tinggiair == 500.0){
+        alert("aman");
+    }if (tinggiair >= 500.1 && tinggiair <=600.0){
+        alert("waspada");
+    }if (tinggiair >= 600.1 && tinggiair <650.0){
+        alert("siaga2");
+    }if (tinggiair > 650.0){
+        alert("siaga1")
+    }
+}catch {
+    alert("Terjadi kesalahan dalam memproses data tinggi air.");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //tiket bioskop,diskon,jumlah tiket//
+        let namapelanggang= prompt("masukan nama")
+        let film= prompt("masukan kode film")
+        let jenisstudio= prompt("maasukan nama studio : regular/premium/VIP")
+        let jumlahtiket= Number(prompt("jumlah tiket"))
+        let metodepembayaran= prompt("masukan jenis pembayaran")
+         let diskon = 0;
+         let harga = 0
+
+        
+        switch (film) {
+            case "kode 1":
+                nama = "";
+                harga = 35000;
+                break;
+                case "2":
+                nama = "misteri malam";
+                harga = 40000;
+                break;
+                case "3":
+                nama = "pahlawan nusantara";
+                harga = 30000;
+                break;
+                case "4":
+                nama = "dunia fantasi";
+                harga = 45000;
+                break;
+            default:
+                nama ="film tidak ditemukan"
+        }
+        switch (jenisstudio) {
+            case "1":
+                nama = "reguler";
+                harga = 0;
+                break;
+            case "2":
+                nama = "premium";
+                harga = 20000;
+                break;
+            case "3":
+                nama = "VIP";
+                harga = 40000;
+                break;
+            default:
+                nama= "jenis studio tidak ada"
+                break;
+        }
+
+        if (jumlahtiket>5) {
+            diskon= 0.1;
+        } else {
+            diskon = 0
+        }
+
+        
+        //switch case pemilihan film jenis file,code,harga//
+        //case studio,kode,jenis studi, biaya tiket//
+        
+        //hitung jumlah tiket yang terjual dikali harga tiket//
+        let hitunghargatiket = jumlahtiket * harga
+        //if else jumlah tiket//
+        //hitung diskon tambahan//
+        let hitungdiskon= hitunghargatiket * diskon
+        //hitunghargasetelahdiskon//
+        let hitunghargasetelahdiskon=hitungdiskon
+        //hitung diskon tambahan//
+        if (diskontambahan = hitunghargasetelahdiskon >300000 ){
+            let diskontambahan=hitunghargasetelahdiskon + 25000;
+        }else {
+            hitunghargasetelahdiskon
+        }
+        //case pembayaran//
+         switch (metodepembayaran) {
+                case "E-wallet":
+                    biayaadmin = 1000;
+                    break;
+                case "Transfer":
+                    biayaadmin = 5000;
+                    break;
+                 case "Qris":
+                    biayaadmin = 2000;
+                    break;
+                default:
+                    biayaadmin = 0;
+                    break;
+            }
+
+//harga yang harus di bayar//
+
+let totalbayarakhir = hitunghargasetelahdiskon;
+
+
+           alert("=======tiket bioskop======" + "\n" +
+            "nama:" + namapelanggang + "\n" +
+            "jenis film    :" + film + "\n" +
+            "jenis studio   :" + jenisstudio + "\n" +
+            "jumlah tiket :" + jumlahtiket + "\n" + 
+            "diskon tambahan :" + diskontambahan + "\n" +
+            "total biaya akhir :" + totalbayarakhir + "\n"
+        );
+
+
+</script>
+</body>
+</html>

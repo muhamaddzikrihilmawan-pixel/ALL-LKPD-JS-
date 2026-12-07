@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nilai = prompt("masukan nilai ")
+        try {
+            if (parseInt (nilai)<0 || parseInt (nilai)>100 ) {
+                throw("Error1");
+            }else if(nilai == "") {
+    	    throw "Error2";
+            }else if(!parseInt(nilai)) {
+    	    throw "Error3";
+            } 
+        } catch (err) {
+            if(err == "Error1") {
+    	alert("Error! nilai di luar rentang dan tidak sesuai");
+    }
+    if(err == "Error2") {
+    	alert("Error! anda tidak menginput nilai");
+    }
+    if(err == "Error3") {
+    	alert("Error! nilai bukan angka");
+    }
+} finally {
+    alert ("proses nilai selesai!")
+}
+
+if(nilai > 0 && nilai < 100) {
+	alert("nilai sesuai");
+}else if(nilai>= 0 && nilai < 100) {
+	alert("nilai sudah sesuai");
+}
+
+    </script>
+</body>
+</html>

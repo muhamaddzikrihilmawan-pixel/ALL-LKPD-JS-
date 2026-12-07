@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let usia = prompt("Masukkan usia anda", "");
+try {
+	if(parseInt(usia) > 100 || parseInt(usia) < 0) {
+    	throw "Error1";
+    }else if(usia == "") {
+    	throw "Error2";
+    }else if(!parseInt(usia)) {
+    	throw "Error3";
+    }
+}catch(err) {
+	if(err == "Error1") {
+    	alert("Error! nilai input usia di luar rentang");
+    }
+    if(err == "Error2") {
+    	alert("Error! anda tidak mengisi input usia");
+    }
+    if(err == "Error3") {
+    	alert("Error! nilai bukan angka");
+    }
+}
+if(usia > 0 && usia < 10) {
+	alert("Tiket yang harus dibayar Rp. 25.000");
+}else if(usia >= 10 && usia < 40) {
+	alert("Tiket yang harus dibayar Rp. 45.000");
+}
+//         function sapa() {
+//             console.log("halo selamat sore");
+
+//         }
+//         sapa()
+
+//         // function:untuk membuat function
+//         //sapa : adalah nama functionnys
+//         // {} : tempat menulis perintah
+//         // sapa () : memeanggil functionnya unutk eksekusi
+
+//         //funtion perkenalan//
+//         function perkenalan(nama) {
+//             console.log("halo nama saya " + nama);
+//         }
+//         perkenalan("dzikri")
+
+
+
+//         //argumen//
+
+//         function penjumlahan(a, b) {
+//             const hasil = a + b
+//             return hasil
+//         }
+//         console.log(penjumlahan(3,4));
+
+//         //default parameter:artinya memberikan nilai default tuuannya agar parameter tetap memiliki nilai
+
+//         function perkalian(x,m=1) {
+//             const hasilperkallian=x*m
+//             return hasilperkallian
+//         }
+//         console.log(perkalian(5)
+//         )
+        
+// //rest parameter
+// function penjumlahan(...nomor) {
+//     let hasilpenjumlahan =0
+
+//     for (let no of nomor) {
+//        hasilpenjumlahan += no;
+
+        
+//     }
+//     return hasilpenjumlahan
+// }
+// console.log(penjumlahan(1,2,3));
+
+
+
+
+
+// function ucapan() {
+//     console.log("hai");
+    
+// }ucapan("hai")
+    </script>
+</body>
+
+</html>
